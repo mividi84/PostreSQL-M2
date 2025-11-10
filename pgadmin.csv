@@ -1,0 +1,6 @@
+"airport_code","airport_name","city","country","coordinates","timezone"
+"BKA","{""en"": ""Bykovo"", ""ru"": ""Быково""}","{""en"": ""Moscow"", ""ru"": ""Москва""}","{""en"": ""Russia"", ""ru"": ""Россия""}","(38.06,55.6172)","Europe/Moscow"
+"DME","{""en"": ""Domodedovo"", ""ru"": ""Домодедово""}","{""en"": ""Moscow"", ""ru"": ""Москва""}","{""en"": ""Russia"", ""ru"": ""Россия""}","(37.9063,55.4088)","Europe/Moscow"
+"OSF","{""en"": ""Ostafyevo"", ""ru"": ""Остафьево""}","{""en"": ""Moscow"", ""ru"": ""Москва""}","{""en"": ""Russia"", ""ru"": ""Россия""}","(37.5072,55.5117)","Europe/Moscow"
+"SVO","{""en"": ""Sheremetyevo"", ""ru"": ""Шереметьево""}","{""en"": ""Moscow"", ""ru"": ""Москва""}","{""en"": ""Russia"", ""ru"": ""Россия""}","(37.4146,55.9726)","Europe/Moscow"
+"VKO","{""en"": ""Vnukovo"", ""ru"": ""Внуково""}","{""en"": ""Moscow"", ""ru"": ""Москва""}","{""en"": ""Russia"", ""ru"": ""Россия""}","(37.2615,55.5915)","Europe/Moscow"
